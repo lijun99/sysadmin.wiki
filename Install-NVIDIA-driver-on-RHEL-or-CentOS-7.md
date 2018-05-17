@@ -1,4 +1,4 @@
-# prerequisite
+# Prerequisite
 ```
 yum -y update
 yum -y groupinstall "GNOME Desktop" "Development Tools"
